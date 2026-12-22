@@ -46,7 +46,7 @@ To remove build artifacts (`*.o`, `kernel.elf`):
 make clean
 ```
 
-## Shell Commands - to enter shell type 'make run'
+## Shell Commands - to enter shell type `make run`
 
 | Command | Description |
 | :--- | :--- |
